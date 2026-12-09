@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Mahmoud Mazrou</title>
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <main class="container not-found" id="main">
+    <p class="code" aria-hidden="true">404</p>
+    <h1 id="nf-title">Page not found</h1>
+    <p id="nf-text">The page you are looking for does not exist or has moved.</p>
+    <a id="nf-link" class="btn btn-primary" href="/">Back to home</a>
+  </main>
+  <script src="/assets/js/data.js"></script>
+  <script>
+    (function () {
+      var lang = "en";
+      try { var s = localStorage.getItem("lang"); if (s === "ar" || s === "en") lang = s; } catch (e) {}
+      var u = window.SITE_DATA[lang].ui;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.getElementById("nf-title").textContent = u.notFoundTitle;
+      document.getElementById("nf-text").textContent = u.notFoundText;
+      document.getElementById("nf-link").textContent = u.backHome;
+      document.title = u.notFoundTitle + " | Mahmoud Mazrou";
+    })();
+  </script>
+</body>
+</html>
