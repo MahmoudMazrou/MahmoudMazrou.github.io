@@ -80,9 +80,9 @@ window.SITE_DATA = {
     openSource: {
       heading: "Open source",
       intro: "Packages and experiments I share publicly.",
-      comingSoon: "Coming soon:",
+      comingSoon: "New on pub.dev",
       comingSoonDefault: "dicom_tags",
-      comingSoonText: "Pure-Dart DICOM metadata reader (coming soon).",
+      comingSoonText: "Pure-Dart DICOM metadata reader for mobile, web and server. dart pub add dicom_tags",
       reposHeading: "On GitHub",
       seeGithub: "See all on GitHub",
       updated: "Updated",
@@ -168,9 +168,9 @@ window.SITE_DATA = {
     openSource: {
       heading: "المصدر المفتوح",
       intro: "حزم وتجارب أشاركها علنًا.",
-      comingSoon: "قريبًا:",
+      comingSoon: "جديد على pub.dev",
       comingSoonDefault: "dicom_tags",
-      comingSoonText: "قارئ بيانات DICOM الوصفية بلغة Dart الخالصة (قريبًا).",
+      comingSoonText: "قارئ بيانات DICOM الوصفية بلغة Dart الخالصة، يعمل على الموبايل والويب والسيرفر.",
       reposHeading: "على GitHub",
       seeGithub: "عرض الكل على GitHub",
       updated: "آخر تحديث",

@@ -201,6 +201,10 @@
         h("p", { class: "eyebrow", text: o.comingSoon }),
         h("h3", { text: pkg, dir: "ltr", class: "mono" }),
         h("p", { text: o.comingSoonText }),
+        h("div", { class: "cta-row" }, [
+          ext("https://pub.dev/packages/" + pkg, "pub.dev", "btn btn-primary"),
+          ext("https://github.com/" + C.githubUser + "/" + pkg, "GitHub", "btn btn-ghost"),
+        ]),
       ])
     );
     var list = h("div", { class: "card repos" }, [h("h3", { text: o.reposHeading })]);
